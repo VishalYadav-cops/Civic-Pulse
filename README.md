@@ -1,72 +1,43 @@
-# CivicPulse — Modular Hackathon Prototype
+# CivicPulse — AI-Powered Infrastructure Failure Intelligence
 
-CivicPulse transforms citizen infrastructure reports into verified incidents, explainable risk scores, and action recommendations. This repository is the modular version of the original single-file prototype.
+CivicPulse transforms fragmented citizen infrastructure reports into verified incidents, explainable risk scores, and actionable maintenance decisions.
 
-## Project structure
+The current repository contains a modular frontend prototype demonstrating the core CivicPulse workflow and user experience.
 
-```text
-CivicPulse-Modular/
-├── index.html
-├── README.md
-└── src/
-    ├── css/
-    │   └── styles.css
-    └── js/
-        ├── 00-react-hooks.js
-        ├── 01-icons.js
-        ├── 02-data.js
-        ├── 03-ai-service.js
-        ├── 04-store.js
-        ├── 05-router.js
-        ├── 06-ui-primitives.js
-        ├── 07-signature.js
-        ├── 08-charts.js
-        ├── 09-map.js
-        ├── 10-notifications.js
-        ├── 11-shell.js
-        ├── 12-landing.js
-        ├── 13-report.js
-        ├── 14-command-center.js
-        ├── 15-incidents.js
-        ├── 16-incident-detail.js
-        ├── 17-field-operations.js
-        ├── 18-risk-map.js
-        ├── 19-analytics.js
-        ├── 20-settings.js
-        └── 21-app.js
-```
+---
 
-## Run locally
+##  Quick Start
 
-1. Open the folder in VS Code.
-2. Install/use the **Live Server** extension, or serve the folder with any static HTTP server.
-3. Open `index.html` through the local server.
+### Prerequisites
 
-A local server is recommended because browser security rules can block some functionality when opening HTML directly with `file://`.
+- Python 3.x
+- Git
+- Modern web browser
 
-## Important hackathon note
+No Python packages are required to run the current prototype.
 
-The current `03-ai-service.js` contains the prototype's mock AI service. It is deliberately isolated so it can later be replaced with calls to the CivicPulse FastAPI backend without rewriting the UI pages.
+### Run the Prototype
 
-The prototype currently demonstrates: citizen reporting, multimodal evidence flow, incident correlation/deduplication, explainable risk scoring, emerging-risk prediction, field operations, analytics, and action-plan generation.
+Clone the repository:
 
-## Suggested next backend integration
+```bash
+git clone https://github.com/VishalYadav-cops/Civic-Pulse.git
+cd Civic-Pulse
+Start the local HTTP server:
+python -m http.server 8000
+If python is not recognized on Windows:
+py -m http.server 8000
+Open the prototype in your browser:
+http://localhost:8000
 
-```text
-React UI
-   ↓ REST / WebSocket
-FastAPI backend
-   ├── /reports
-   ├── /incidents
-   ├── /risk
-   ├── /field-operations
-   └── /analytics
-        ↓
-SQLite / PostgreSQL
-        ↓
-AI Fusion Pipeline → Risk Engine → LLM Action Summary
-```
+## 🧭 Judge Demo Flow
 
-## GitHub
+After opening the prototype, the recommended evaluation flow is:
 
-Do not commit API keys or `.env` files. Add secrets through environment variables when the real AI/backend services are connected.
+1. **Report an Issue** — submit a simulated infrastructure complaint and observe the AI processing flow.
+2. **Command Center** — view how multiple citizen signals are converted into prioritized infrastructure incidents.
+3. **Incidents** — search and filter incidents by category, severity, and status.
+4. **Incident Details** — inspect the explainable risk breakdown and generated action plan.
+5. **Risk Map** — explore emerging infrastructure-risk zones and their contributing factors.
+6. **Field Operations** — see how prioritized incidents move toward field-team action.
+7. **Analytics** — examine infrastructure incident and reporting trends.
